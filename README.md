@@ -16,7 +16,7 @@ The ultimate data-driven All-In-One utility belt for IT infrastructure support. 
 Run the latest version directly from your PowerShell terminal. Open PowerShell as Administrator and paste the following command:
 
 ```powershell
-irm [tinyurl.com/VikToolBox](https://tinyurl.com/VikToolBox) | iex
+irm toolbox.viklabs.dev | iex
 ```
 *(Note: The v3.0.0 Engine features an auto-elevation protocol. If you forget to run as Admin, it will automatically request the necessary privileges).*
 
